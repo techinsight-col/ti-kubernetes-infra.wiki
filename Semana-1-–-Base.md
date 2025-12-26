@@ -13,11 +13,11 @@ Establecer una base funcional de Kubernetes usando k3s en un único nodo local, 
 
 Host: máquina local (single-node)
 OS: Ubuntu Server 24.04
-Kubernetes: k3s
+_Kubernetes: k3s_
 
 ## 1.1 Actualización del sistema
-sudo apt update && sudo apt upgrade -y
-sudo reboot
+`sudo apt update && sudo apt upgrade -y`
+`sudo reboot`
 
 ## 1.2 Instalación de utilidades básicas
 sudo apt install -y \
