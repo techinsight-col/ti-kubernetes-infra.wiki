@@ -11,38 +11,38 @@ Establecer una base funcional de Kubernetes usando k3s en un único nodo local, 
 
 ## Entorno
 
-Host: máquina local (single-node)
-OS: Ubuntu Server 24.04
-Kubernetes: k3s
+Host: máquina local (single-node)\
+OS: Ubuntu Server 24.04\
+Kubernetes: k3s\
 
 ## 1.1 Actualización del sistema
 `sudo apt update && sudo apt upgrade -y`\
 `sudo reboot`
 
 ## 1.2 Instalación de utilidades básicas
-sudo apt install -y \
-  curl \
-  wget \
-  git \
-  ca-certificates \
-  gnupg \
-  lsb-release \
-  htop
+`sudo apt install -y \`
+  `curl \`
+  `wget \`
+  `git \`
+  `ca-certificates \`
+  `gnupg \`
+  `lsb-release \`
+  `htop`
 
 # 2. Instalación de k3s
 
 Se instala k3s con la configuración por defecto (Traefik incluido).
 
-curl -sfL https://get.k3s.io | sh -
+`curl -sfL https://get.k3s.io | sh -`
 
 ## 2.1 Verificación del servicio
-sudo systemctl status k3s
+`sudo systemctl status k3s`
 
 # 3. Configuración de kubectl (sin sudo)
 ## 3.1 Copia del kubeconfig
-mkdir -p ~/.kube
-sudo cp /etc/rancher/k3s/k3s.yaml ~/.kube/config
-sudo chown $(id -u):$(id -g) ~/.kube/config
+`mkdir -p ~/.kube`
+`sudo cp /etc/rancher/k3s/k3s.yaml ~/.kube/config`
+`sudo chown $(id -u):$(id -g) ~/.kube/config`
 
 ## 3.2 Persistencia de la variable de entorno
 echo 'export KUBECONFIG=~/.kube/config' >> ~/.bashrc
