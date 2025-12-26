@@ -299,10 +299,9 @@ kubectl apply -f k8s/base/apps/users-api/service.yaml
 ## 11. Prueba de conectividad interna
 
 ```bash
-kubectl run --rm -it \
+kubectl run curl-test --rm -it \
   --image=curlimages/curl \
   --restart=Never \
-  --generate-name=curl- \
   -n internal-platform \
   -- curl http://users-api/health
 ```
