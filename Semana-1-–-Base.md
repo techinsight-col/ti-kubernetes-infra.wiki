@@ -20,14 +20,14 @@ Kubernetes: k3s\
 `sudo reboot`
 
 ## 1.2 Instalación de utilidades básicas
-`sudo apt install -y \`
-  `curl \`
-  `wget \`
-  `git \`
-  `ca-certificates \`
-  `gnupg \`
-  `lsb-release \`
-  `htop`
+`sudo apt install -y \
+  curl \
+  wget \
+  git \
+  ca-certificates \
+  gnupg \
+  lsb-release \
+  htop`
 
 # 2. Instalación de k3s
 
